@@ -56,7 +56,7 @@ export default function PrivacyPolicy({ onNavigateHome }) {
               We only collect information essential for providing seamless campus food ordering, live status notifications, and order verification:
             </p>
             <ul className="space-y-2.5 ml-4 text-slate-600 list-disc list-outside">
-              <li><strong>Account Credentials:</strong> Full name, student email address, and phone number (used for login and order OTP verification).</li>
+              <li><strong>Account Credentials:</strong> Full name, student email address, and phone number (used for login and order).</li>
               <li><strong>Campus Profile:</strong> Your affiliated university, engineering college, or campus block (to ensure accurate menu and canteen routing).</li>
               <li><strong>Order Data:</strong> Details of items ordered, scheduled pickup times, token numbers, order timestamps, and transaction receipts.</li>
               <li><strong>Device & Diagnostic Data:</strong> Device model, OS version, app performance logs, and push notification tokens to send live kitchen updates.</li>
